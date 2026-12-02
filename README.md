@@ -5,3 +5,4 @@
 - Prevent selection of booked seats.
 - Highlight selected seats.
 - Display selected seat numbers.
+ 
